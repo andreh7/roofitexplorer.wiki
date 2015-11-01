@@ -6,6 +6,6 @@ It is currently in alpha stage but has already been used to provide useful visua
 
 Snapshots of binary files are made available on the [[../downloads|downloads page]]. The jar files provided there can be run from the command line (tested on OSX and Linux) as:
 
-`java -jar rooFitExplorer-....jar [ options ]`
+    java -jar rooFitExplorer-....jar [ options ]
 
 ## Screenshots
