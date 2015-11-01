@@ -10,4 +10,4 @@ Snapshots of binary files are made available on the [[../downloads|downloads pag
 
 ## Screenshots
 
-![screenshot](screenshot01.png)
+![](https://raw.githubusercontent.com/wiki/andreh7/roofitexplorer/screenshot01.png)
