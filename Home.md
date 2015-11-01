@@ -1,4 +1,4 @@
-= RooFitExplorer =
+# RooFitExplorer
 
 This is a tool to interactively visualize RooFit workspaces and aims to be a 'RooFit graphical browser'. It grew out of the need to navigate a [[http://roofit.sourceforge.net/|RootFit]] workspace more easily and with a graphical interface.
 
@@ -11,4 +11,4 @@ java -jar rooFitExplorer-....jar [ options ]
 }}}
 
 
-== Screenshots ==
+## Screenshots
