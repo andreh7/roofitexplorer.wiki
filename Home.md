@@ -9,3 +9,5 @@ Snapshots of binary files are made available on the [[../downloads|downloads pag
     java -jar rooFitExplorer-....jar [ options ]
 
 ## Screenshots
+
+![screenshot](screenshot01.png)
